@@ -46,7 +46,7 @@ LanguageCode将会被替换为`<html lang="zh-cmn-Hans">`
 
 DefaultContentLanguage会被**i18n**使用
 
-所有翻译都在i18你文件夹下, 现在主题具有如下的本地化文件:
+所有翻译都在i18n文件夹下, 现在主题具有如下的本地化文件:
 
 * en
 * zh
