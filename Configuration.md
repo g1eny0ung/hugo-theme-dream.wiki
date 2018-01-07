@@ -95,6 +95,8 @@ Because my blog was written in Chinese, I need to set this to correct my post's 
   linkedin = "钺杨g1eny0ung"
   codepen = "g1eny0ung"
   stackoverflow = "5676489/g1eny0ung"
+
+  siteStartYear = 2016
 ```
 
 `author, description` used in `layouts/partials/head.html`
