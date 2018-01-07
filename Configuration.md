@@ -28,6 +28,8 @@ hasCJKLanguage = true
   linkedin = "钺杨g1eny0ung"
   codepen = "g1eny0ung"
   stackoverflow = "5676489/g1eny0ung"
+
+  blogStartYear = "2016"
 ```
 
 ## Details
@@ -110,3 +112,7 @@ You can open an issue or pull request to add links, now only these works:
 * linkedin
 * codepen
 * stackoverflow
+
+`blogStartYear = "2016"`
+
+Set your blog's start year, then the header will show as **blogStartYear - currentYear (eg: 2016 - 2018)**
