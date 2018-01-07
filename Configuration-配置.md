@@ -95,6 +95,8 @@ DefaultContentLanguage会被**i18n**使用
   linkedin = "钺杨g1eny0ung"
   codepen = "g1eny0ung"
   stackoverflow = "5676489/g1eny0ung"
+
+  siteStartYear = 2016
 ```
 
 `author, description` 在 `layouts/partials/head.html` 使用
