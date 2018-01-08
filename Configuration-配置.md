@@ -103,7 +103,7 @@ DefaultContentLanguage会被**i18n**使用
 
 `author, motto` 在 `layouts/partials/header.html` 使用
 
-`avatar` 路径相对于你的 **static folder**
+`avatar` 路径相对于你的 **static folder**，确保添加一个‘/’在字符串前部，这使得图片相对于根路径
 
 下面的社交链接将会被展现在关于页面 `layouts/partials/back.html`
 
