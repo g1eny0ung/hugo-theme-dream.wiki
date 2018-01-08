@@ -103,7 +103,7 @@ Because my blog was written in Chinese, I need to set this to correct my post's 
 
 `author, motto` used in `layouts/partials/header.html`
 
-The `avatar` path is relative your **static folder**
+The `avatar` path is relative your **static folder**, make sure add '/' at the front of your avatar string. This makes the image path relative to root
 
 The below social links showed on about page `layouts/partials/back.html`
 
