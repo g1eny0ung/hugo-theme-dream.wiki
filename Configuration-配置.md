@@ -30,6 +30,7 @@ hasCJKLanguage = true
   stackoverflow = "5676489/g1eny0ung"
 
   siteStartYear = 2016
+  aboutHeader = "关于"
 ```
 
 ## 细节解释
@@ -97,6 +98,7 @@ DefaultContentLanguage会被**i18n**使用
   stackoverflow = "5676489/g1eny0ung"
 
   siteStartYear = 2016
+  aboutHeader = "关于"
 ```
 
 `author, description` 在 `layouts/partials/head.html` 使用
@@ -118,3 +120,7 @@ DefaultContentLanguage会被**i18n**使用
 `siteStartYear = 2016`
 
 设置你的站点的建设时间, 然后header将会被展示为 **siteStartYear - currentYear (eg: 2016 - 2018)**
+
+`aboutHeader = "关于"`
+
+自定义你的`关于信息`的标题
