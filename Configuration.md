@@ -30,6 +30,7 @@ hasCJKLanguage = true
   stackoverflow = "5676489/g1eny0ung"
 
   siteStartYear = 2016
+  aboutHeader = "About"
 ```
 
 ## Details
@@ -118,3 +119,7 @@ You can open an issue or pull request to add links, now only these works:
 `siteStartYear = 2016`
 
 Set your site's start year, then the header will show as **siteStartYear - currentYear (eg: 2016 - 2018)**
+
+`aboutHeader = "About"`
+
+Custom your `about info` header
