@@ -98,6 +98,7 @@ Because my blog was written in Chinese, I need to set this to correct my post's 
   stackoverflow = "5676489/g1eny0ung"
 
   siteStartYear = 2016
+  aboutHeader = "About"
 ```
 
 `author, description` used in `layouts/partials/head.html`
