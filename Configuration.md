@@ -31,6 +31,10 @@ hasCJKLanguage = true
 
   siteStartYear = 2016
   aboutHeader = "About"
+
+  paginate = 4
+  
+  favicon = "/favicon.ico"
 ```
 
 ## Details
@@ -99,6 +103,10 @@ Because my blog was written in Chinese, I need to set this to correct my post's 
 
   siteStartYear = 2016
   aboutHeader = "About"
+
+  paginate = 4
+  
+  favicon = "/favicon.ico"
 ```
 
 `author, description` used in `layouts/partials/head.html`
@@ -123,4 +131,12 @@ Set your site's start year, then the header will show as **siteStartYear - curre
 
 `aboutHeader = "About"`
 
-Custom your `about info` header
+Custom your `about info` header, in `back.html`
+
+`paginate = 4`
+
+Custom numbers of post will be displayed per page
+
+`favicon = "/favicon.ico"`
+
+Custom the [favicon](https://en.wikipedia.org/wiki/Favicon), place it in your `static` folder, same as `avatar`
