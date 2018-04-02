@@ -8,6 +8,4 @@ Dream is a hugo theme.
 
 [[Custom post archives]]
 
-## Translation
-
-[[Configuration 配置]]
+## Translations
