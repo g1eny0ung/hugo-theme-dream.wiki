@@ -1,5 +1,7 @@
 Here is an example `config.toml`
 
+Here is my blog's [repo](https://github.com/g1eny0ung/blog), you can also view my `config.toml`.
+
 ```
 baseURL = "https://g1eny0ung.github.io"
 languageCode = "zh-cmn-Hans"
