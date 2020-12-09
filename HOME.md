@@ -1,1 +1,1 @@
-# HOME
+# 🌱 hugo-theme-dream
